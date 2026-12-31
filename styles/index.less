@@ -1,0 +1,65 @@
+@import 'ui-variables';
+
+.winmail-reader {
+  width: 100%;
+
+  .winmail-content {
+    margin-top: 12px;
+  }
+
+  .winmail-summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 14px;
+    font-size: 0.9em;
+    color: @text-color-subtle;
+    a {
+      cursor: pointer;
+      white-space: nowrap;
+    }
+  }
+
+  .winmail-note {
+    font-size: 0.9em;
+    color: @text-color-subtle;
+  }
+
+  .winmail-text {
+    margin-bottom: 10px;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+    cursor: text;
+    user-select: text;
+  }
+
+  .winmail-meeting {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 10px;
+    padding: 10px 14px;
+    border: 1px solid color-mix(in srgb, @component-active-color 25%, transparent);
+    border-radius: @border-radius-base * 2;
+    background: color-mix(in srgb, @component-active-color 6%, transparent);
+
+    .winmail-meeting-details {
+      min-width: 0;
+      user-select: text;
+    }
+    .winmail-meeting-heading {
+      font-size: 0.85em;
+      color: @text-color-subtle;
+    }
+    .winmail-meeting-title {
+      font-weight: 600;
+    }
+    &.is-cancelled .winmail-meeting-title {
+      text-decoration: line-through;
+    }
+    .btn {
+      flex-shrink: 0;
+    }
+  }
+}
