@@ -64,6 +64,14 @@ There is nothing to set. The plugin speaks English, French and German, following
 - Forwarding the message forwards the original `winmail.dat`.
 - Contacts and tasks sent by Outlook are shown as text only.
 
+## 🎨 Companion theme: Brume
+
+<p align="center">
+  <a href="https://github.com/AlexandreAgrn/mailspring-theme-brume"><img src="https://raw.githubusercontent.com/AlexandreAgrn/mailspring-theme-brume/main/screenshots/brume.png" alt="Brume for Mailspring: navigation rail, thread list and a conversation" width="80%"></a>
+</p>
+
+[Brume](https://github.com/AlexandreAgrn/mailspring-theme-brume) is a light, pastel theme for Mailspring, in two variants, ready for Mailspring 2. Winmail Reader is fully compatible: the meeting card takes Brume's accent color, as in the picture above.
+
 ## 🛠️ Development
 
 ```sh
